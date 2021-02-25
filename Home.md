@@ -1,1 +1,1 @@
-Welcome to the CrowdTrials wiki!![]([[images/ProjectPart2UML.pdf]])
+Welcome to the CrowdTrials wiki!![[images/ProjectPart2UML.pdf]]
