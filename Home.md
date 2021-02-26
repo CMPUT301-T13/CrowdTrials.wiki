@@ -1,2 +1,2 @@
-![](images/CrowdTrialsUML-1.png)
+![](Downloads/CrowdTrialsUML.png)
 Welcome to the CrowdTrials wiki!!
