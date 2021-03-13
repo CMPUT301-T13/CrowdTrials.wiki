@@ -8,3 +8,8 @@
 * Seunghee Lee        : seunghee
 
 ## Project Part 2 Deliverables
+* UML Diagram
+* User Interface Mockups
+* User Stories
+* Work Distribution
+
