@@ -8,7 +8,7 @@
 * Seunghee Lee        : seunghee
 
 ## Project Part 2 Deliverables
-* UML Diagram
+* [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [Work Distribution](https://github.com/CMPUT301-T13/CrowdTrials/wiki/Part-2---Work-Distribution)
