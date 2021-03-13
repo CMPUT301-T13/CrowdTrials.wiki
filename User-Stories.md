@@ -18,3 +18,10 @@
 
 [US 01.09.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/24)
 
+## Questions
+
+[US 02.01.01 Ask a question about an experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/11)
+
+[US 02.02.01 Ask to reply to questions about an experiment] (https://github.com/CMPUT301-T13/CrowdTrials/issues/10)
+
+[US 02.03.01 Browse questions and replies about an experiment] (https://github.com/CMPUT301-T13/CrowdTrials/issues/9)
