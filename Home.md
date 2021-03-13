@@ -1,2 +1,10 @@
-Welcome to the CrowdTrials wiki!!
-![](https://media.discordapp.net/attachments/806355801471844397/814992224893796382/CrowdTrialsUML.png?width=1164&height=612)
+# Welcome to the CrowdTrials wiki!!
+## Team Members:
+* Jaspreet Kaur Sohal : jsohal
+* Sanjeev Kotha       : kotha
+* Matthew Mullen      : mtmullen
+* Omar Mohamud        : omohamud
+* Harkirat Malhi      : hsmalhi
+* Seunghee Lee        : seunghee
+
+## Project Part 2 Deliverables
