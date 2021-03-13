@@ -9,7 +9,7 @@
 
 ## Project Part 2 Deliverables
 * UML Diagram
-* User Interface Mockups
+* [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * User Stories
 * [Work Distribution](https://github.com/CMPUT301-T13/CrowdTrials/wiki/Part-2---Work-Distribution)
 
