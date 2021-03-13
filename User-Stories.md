@@ -1,20 +1,20 @@
 ## Experiment
 
-[US 01.01.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/29)
+[US 01.01.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/29)
 
-[US 01.02.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/30)
+[US 01.02.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/30)
 
-[US 01.03.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/22)
+[US 01.03.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/22)
 
-[US 01.04.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/23)
+[US 01.04.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/23)
 
-[US 01.05.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/31)
+[US 01.05.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/31)
 
-[US 01.06.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/13)
+[US 01.06.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/13)
 
-[US 01.07.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/12)
+[US 01.07.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/12)
 
-[US 01.08.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/14)
+[US 01.08.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/14)
 
-[US 01.09.01](https://github.com/CMPUT301-T13/CrowdTrials/issues/24)
+[US 01.09.01 [E]](https://github.com/CMPUT301-T13/CrowdTrials/issues/24)
 
