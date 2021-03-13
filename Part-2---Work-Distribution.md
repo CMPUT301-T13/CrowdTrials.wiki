@@ -1,5 +1,5 @@
 ### Sanjeev
-* Based on project requirements, worked alongside Omar to create user stories and assembled them into a storyboard.
+* Based on project requirements, worked alongside Omar to create user interface mockups.
 
 ### Matthew
 * Referred to story board and created the UML Diagram alongside Jaspreet
@@ -10,7 +10,7 @@
 
 
 ### Omar
-* Based on project requirements, worked alongside Sanjeev to create user stories and assembled them into a storyboard.
+* Based on project requirements, worked alongside Sanjeev to create user interface mockups.
 
 ### Jaspreet
 * Worked alongside Matthew to create the UML diagram
