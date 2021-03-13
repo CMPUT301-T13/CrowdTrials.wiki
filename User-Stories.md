@@ -34,7 +34,7 @@
 
 [US 03.03.01 [QR] Register an arbitrary bar code](https://github.com/CMPUT301-T13/CrowdTrials/issues/16)
 
-##User profile
+## User profile
 
 [US 04.01.01 [U] Unique username and contact information](https://github.com/CMPUT301-T13/CrowdTrials/issues/32)
 
@@ -42,18 +42,18 @@
 
 [US 04.03.01 [U] Retrieve and show profile](https://github.com/CMPUT301-T13/CrowdTrials/issues/18)
 
-##Searching
+## Searching
 
 [US 05.01.01 [S] Specify a keyword and search for experiments](https://github.com/CMPUT301-T13/CrowdTrials/issues/26)
 
 [US 05.02.01 [S] Search results to show info for each experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/27)
 
-##Location
+## Location
 
 [US 06.01.01 [L] Specify requirement of Geo-location](https://github.com/CMPUT301-T13/CrowdTrials/issues/19)
 
 [US 06.02.01 [L] Add Geo-location](https://github.com/CMPUT301-T13/CrowdTrials/issues/20)
 
-[US 06.03.01 [L] Warn about geo-location)(https://github.com/CMPUT301-T13/CrowdTrials/issues/21) 
+[US 06.03.01 [L] Warn about geo-location](https://github.com/CMPUT301-T13/CrowdTrials/issues/21) 
 
 [US 06.04.01 [L] See a map of geo-locations](https://github.com/CMPUT301-T13/CrowdTrials/issues/28)
