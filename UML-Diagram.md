@@ -1,1 +1,1 @@
-[[images/CrowdTrialsUML-2.png]]
+[[images/CrowdTrialsUML-2.jpg]]
