@@ -38,9 +38,9 @@
 
 [US 04.01.01 [U] Unique username and contact information](https://github.com/CMPUT301-T13/CrowdTrials/issues/32)
 
-US 04.02.01 [U] Edit the contact information](https://github.com/CMPUT301-T13/CrowdTrials/issues/17)
+[US 04.02.01 [U] Edit the contact information](https://github.com/CMPUT301-T13/CrowdTrials/issues/17)
 
-US 04.03.01 [U] Retrieve and show profile](https://github.com/CMPUT301-T13/CrowdTrials/issues/18)
+[US 04.03.01 [U] Retrieve and show profile](https://github.com/CMPUT301-T13/CrowdTrials/issues/18)
 
 ##Searching
 
