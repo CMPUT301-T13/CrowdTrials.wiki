@@ -20,8 +20,16 @@
 
 ## Questions
 
-[US 02.01.01 Ask a question about an experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/11)
+[US 02.01.01 [Q] Ask a question about an experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/11)
 
-[US 02.02.01 Ask to reply to questions about an experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/10)
+[US 02.02.01 [Q] Ask to reply to questions about an experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/10)
 
-[US 02.03.01 Browse questions and replies about an experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/9)
+[US 02.03.01 [Q] Browse questions and replies about an experiment](https://github.com/CMPUT301-T13/CrowdTrials/issues/9)
+
+## QR Codes
+
+[US 03.01.01 [QR] Generate QR codes](https://github.com/CMPUT301-T13/CrowdTrials/issues/25)
+
+[US 03.02.01 [QR] Scan QR codes](https://github.com/CMPUT301-T13/CrowdTrials/issues/15)
+
+[US 03.03.01 [QR] Register an arbitrary bar code](https://github.com/CMPUT301-T13/CrowdTrials/issues/16)
