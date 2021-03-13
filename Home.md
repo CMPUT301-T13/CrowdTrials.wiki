@@ -11,5 +11,5 @@
 * UML Diagram
 * User Interface Mockups
 * User Stories
-* [Work Distribution](https://github.com/CMPUT301-T13/CrowdTrials.wiki.git)
+* [Work Distribution](https://github.com/CMPUT301-T13/CrowdTrials/wiki/Part-2---Work-Distribution)
 
