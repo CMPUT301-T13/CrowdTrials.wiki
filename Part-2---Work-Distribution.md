@@ -2,7 +2,7 @@
 * Based on project requirements, worked alongside Omar to create user interface mockups.
 
 ### Matthew
-* Referred to story board and created the UML Diagram alongside Jaspreet
+* OOA and referred to story board and created the UML Diagram alongside Jaspreet
 
 ### Seunghee
 * Used the user stories provided in the project description to create backlog items alongside Harkirat.
