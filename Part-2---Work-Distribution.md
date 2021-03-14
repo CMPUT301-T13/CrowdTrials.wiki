@@ -14,6 +14,7 @@
 
 ### Jaspreet
 * Worked alongside Matthew to create the UML diagram
+* GitHub Wiki page
 
 ### Harkirat 
 * Used the user stories provided in the project description to create backlog items alongside Seunghee.
