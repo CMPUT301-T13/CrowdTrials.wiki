@@ -13,7 +13,7 @@
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [Work Distribution](https://github.com/CMPUT301-T13/CrowdTrials/wiki/Part-2---Work-Distribution)
-* [TA Deedback](https://github.com/CMPUT301-T13/CrowdTrials/wiki/TA-Feedback-Part-2)
+* [TA Feedback](https://github.com/CMPUT301-T13/CrowdTrials/wiki/TA-Feedback-Part-2)
 
 ## Project Part 3 Deliverables
 * [Work Distribution]
