@@ -21,7 +21,7 @@
 * [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
 * [UML Diagram]
 * [User Interface Mockups]
-* [User Stories]
+* [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [TA Feedback]
 * [Javadoc]
 
