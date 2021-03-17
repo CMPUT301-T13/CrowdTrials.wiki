@@ -17,7 +17,7 @@
 
 ## Project Part 3 Deliverables
 * [Work Distribution]
-* [Sprint Planning and Reviews]
+* [Sprint Planning and Reviews](https://docs.google.com/document/d/1ons5Ca0gFopigDoV6xeZqL4pZiO4D0Uloey1_u2E12M/edit)
 * [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
 * [UML Diagram]
 * [User Interface Mockups]
