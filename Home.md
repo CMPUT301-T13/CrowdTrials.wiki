@@ -16,7 +16,7 @@
 * [TA Feedback](https://github.com/CMPUT301-T13/CrowdTrials/wiki/TA-Feedback-Part-2)
 
 ## Project Part 3 Deliverables
-* [Work Distribution]
+* [Work Distribution](https://github.com/CMPUT301-T13/CrowdTrials/wiki/Part-3-Work-Distribution)
 * [Sprint Planning and Reviews](https://docs.google.com/document/d/1ons5Ca0gFopigDoV6xeZqL4pZiO4D0Uloey1_u2E12M/edit)
 * [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
 * [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
