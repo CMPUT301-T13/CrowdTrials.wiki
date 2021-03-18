@@ -19,12 +19,19 @@
 * [Work Distribution]
 * [Sprint Planning and Reviews](https://docs.google.com/document/d/1ons5Ca0gFopigDoV6xeZqL4pZiO4D0Uloey1_u2E12M/edit)
 * [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
-* [UML Diagram]
-* [User Interface Mockups]
+* [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
+* [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [TA Feedback]
 * [Javadoc]
 
 ## Project Part 4 Deliverables
-
+* [Work Distribution]
+* [Sprint Planning and Reviews]
+* [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
+* [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
+* [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
+* [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
+* [TA Feedback]
+* [Javadoc]
 
