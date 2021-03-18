@@ -22,7 +22,7 @@
 * [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
-* [TA Feedback]
+* [TA Feedback](https://github.com/CMPUT301-T13/CrowdTrials/wiki/TA-Feedback-Part-3)
 * [Javadoc]
 
 ## Project Part 4 Deliverables
