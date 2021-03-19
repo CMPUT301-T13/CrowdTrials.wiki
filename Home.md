@@ -23,7 +23,7 @@
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [TA Feedback](https://github.com/CMPUT301-T13/CrowdTrials/wiki/TA-Feedback-Part-3)
-* [Javadoc]
+* [Javadoc](https://github.com/CMPUT301-T13/CrowdTrials/tree/main/Javadocs)
 
 ## Project Part 4 Deliverables
 * [Work Distribution]
@@ -33,5 +33,5 @@
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [TA Feedback]
-* [Javadoc](https://github.com/CMPUT301-T13/CrowdTrials/tree/main/Javadocs)
+* [Javadoc]
 
