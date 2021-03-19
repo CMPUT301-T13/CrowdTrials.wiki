@@ -1,2 +1,11 @@
+### Part2 UML Class Diagram - draft
+
 [[images/CrowdTrialsUML-3.jpg]]
+
+Part2 UML Class Diagram
+
 [[https://github.com/CMPUT301-T13/CrowdTrials/blob/main/CrowdTrials/doc/part2_classUML.jpg]]
+
+### Part3 UML Class Diagram
+
+[[https://github.com/CMPUT301-T13/CrowdTrials/blob/main/CrowdTrials/doc/part3_UMLclassDiagram.jpg]]
