@@ -21,6 +21,7 @@
 * [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
 * [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
+* [Storyboard Sequences](https://github.com/CMPUT301-T13/CrowdTrials/wiki/Storyboard-Sequences)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [TA Feedback](https://github.com/CMPUT301-T13/CrowdTrials/wiki/TA-Feedback-Part-3)
 * [Javadoc](https://raw.githack.com/CMPUT301-T13/CrowdTrials/main/Javadocs/index.html)
