@@ -33,5 +33,5 @@
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [TA Feedback]
-* [Javadoc]
+* [Javadoc](https://github.com/CMPUT301-T13/CrowdTrials/tree/main/Javadocs)
 
