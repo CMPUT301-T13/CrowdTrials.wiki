@@ -42,6 +42,8 @@
 
 [US 04.03.01 [U] Retrieve and show profile](https://github.com/CMPUT301-T13/CrowdTrials/issues/18)
 
+[US 04.04.01 [U] No login screen](https://github.com/CMPUT301-T13/CrowdTrials/issues/91)
+
 ## Searching
 
 [US 05.01.01 [S] Specify a keyword and search for experiments](https://github.com/CMPUT301-T13/CrowdTrials/issues/26)
