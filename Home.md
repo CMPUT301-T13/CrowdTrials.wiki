@@ -26,12 +26,12 @@
 * [Javadoc](https://raw.githack.com/CMPUT301-T13/CrowdTrials/main/Javadocs/index.html)
 
 ## Project Part 4 Deliverables
-* [Work Distribution]
-* [Sprint Planning and Reviews] (https://docs.google.com/document/d/1ons5Ca0gFopigDoV6xeZqL4pZiO4D0Uloey1_u2E12M/edit?ts=605168b0)
+
+* [Sprint Planning and Reviews](https://docs.google.com/document/d/1ons5Ca0gFopigDoV6xeZqL4pZiO4D0Uloey1_u2E12M/edit?ts=605168b0)
 * [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
 * [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Stories)
 * [TA Feedback](https://github.com/CMPUT301-T13/CrowdTrials/wiki/TA-Feedback-Part-4)
-* [Javadoc]
+* [Javadoc](https://raw.githack.com/CMPUT301-T13/CrowdTrials/main/Javadocs/index.html)
 
