@@ -9,3 +9,7 @@ Part2 UML Class Diagram
 ### Part3 UML Class Diagram
 
 [[https://github.com/CMPUT301-T13/CrowdTrials/blob/main/CrowdTrials/doc/part3_UMLclassDiagram.jpg]]
+
+### Part4 UML Class Diagram
+
+[[https://github.com/CMPUT301-T13/CrowdTrials/blob/main/CrowdTrials/doc/part4uml.pdf]]
