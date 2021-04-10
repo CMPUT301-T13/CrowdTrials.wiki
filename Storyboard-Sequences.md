@@ -1,4 +1,3 @@
-![](https://github.com/CMPUT301-T13/CrowdTrials/blob/main/doc/StoryBoard_Part_12-page-001%20(1).jpg)
 ![StoryBoards_page-0011](https://user-images.githubusercontent.com/57577148/111023659-c1fff200-83f3-11eb-909b-76390061d809.jpg)
 ![StoryBoards_page-0001](https://user-images.githubusercontent.com/57577148/111023661-c3c9b580-83f3-11eb-9585-fe96cd8fbf26.jpg)
 ![StoryBoards_page-0002](https://user-images.githubusercontent.com/57577148/111023663-c4624c00-83f3-11eb-98a6-3cba772d3339.jpg)
