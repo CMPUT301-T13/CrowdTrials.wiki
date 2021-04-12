@@ -2,7 +2,7 @@
 
 [[images/CrowdTrialsUML-3.jpg]]
 
-Part2 UML Class Diagram
+### Part2 UML Class Diagram
 
 [[https://github.com/CMPUT301-T13/CrowdTrials/blob/main/CrowdTrials/doc/part2_classUML.jpg]]
 
