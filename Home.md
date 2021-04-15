@@ -27,7 +27,7 @@
 
 ## Project Part 4 Deliverables
 
-* [Sprint Planning and Reviews](https://docs.google.com/document/d/1ons5Ca0gFopigDoV6xeZqL4pZiO4D0Uloey1_u2E12M/edit?ts=605168b0)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301-T13/CrowdTrials/files/6315546/Sprint.Review.-.Final.CP.pdf)
 * [Product Backlog](https://github.com/CMPUT301-T13/CrowdTrials/projects/4)
 * [UML Diagram](https://github.com/CMPUT301-T13/CrowdTrials/wiki/UML-Diagram)
 * [User Interface Mockups](https://github.com/CMPUT301-T13/CrowdTrials/wiki/User-Interface-Mockups)
